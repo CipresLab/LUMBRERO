@@ -1,0 +1,23 @@
+# LUMBRERO · Manual de marca
+> Manual de marca de Lumbrero, organización que acompaña a personas, equipos y organizaciones a encontrar su propia luz. Reglas para personas y agentes de IA. Desarrollado por CIPRÉS LAB.
+
+## Reglas
+- [lumbrero-marca.md](https://cipreslab.github.io/LUMBRERO/lumbrero-marca.md): el manual completo en texto. Léelo antes de diseñar o redactar.
+- [tokens.json](https://cipreslab.github.io/LUMBRERO/tokens.json): colores, proporciones, combinaciones, sello y tipografía.
+- [css/tokens.css](https://cipreslab.github.io/LUMBRERO/css/tokens.css): variables CSS y fuentes.
+
+## Logos oficiales (no redibujar ni generar con IA)
+- [Principal vertical, café, para fondos claros](https://cipreslab.github.io/LUMBRERO/logos/lumbrero-vertical-cafe.svg)
+- [Principal vertical, marfil, para fondos oscuros](https://cipreslab.github.io/LUMBRERO/logos/lumbrero-vertical-marfil.svg)
+- [Horizontal, café](https://cipreslab.github.io/LUMBRERO/logos/lumbrero-horizontal-cafe.svg)
+- [Horizontal, marfil](https://cipreslab.github.io/LUMBRERO/logos/lumbrero-horizontal-marfil.svg)
+- [Sello, café](https://cipreslab.github.io/LUMBRERO/logos/lumbrero-sello-cafe.svg)
+- [Sello, marfil](https://cipreslab.github.io/LUMBRERO/logos/lumbrero-sello-marfil.svg)
+- [Sello, dorado, solo sobre tinta](https://cipreslab.github.io/LUMBRERO/logos/lumbrero-sello-luz.svg)
+- [Sello, tinta, solo sobre blanco](https://cipreslab.github.io/LUMBRERO/logos/lumbrero-sello-tinta.svg)
+- [Logotipo, café](https://cipreslab.github.io/LUMBRERO/logos/lumbrero-logotipo-cafe.svg)
+- [Logotipo, marfil](https://cipreslab.github.io/LUMBRERO/logos/lumbrero-logotipo-marfil.svg)
+
+## Opcional
+- [Manual visual](https://cipreslab.github.io/LUMBRERO/)
+- [Kit de marca (.zip)](https://cipreslab.github.io/LUMBRERO/descargas/lumbrero-kit-de-marca.zip)

@@ -1,0 +1,15 @@
+/* Lumbrero · valores de marca (Manual 2026, CIPRÉS LAB) */
+@font-face{font-family:'Instrument Serif';src:url(../fonts/instrument-serif-latin-400-normal.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'Instrument Serif';font-style:italic;src:url(../fonts/instrument-serif-latin-400-italic.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'Instrument Sans';font-weight:400 700;src:url(../fonts/instrument-sans-latin-wght-normal.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'Rock Salt';src:url(../fonts/rock-salt.woff2) format('woff2');font-display:swap}
+:root{
+  --oliva:#5F6440;--cafe:#3A2A21;      /* principales */
+  --arena:#B8A58A;--salvia:#C2BEA8;    /* acompañantes */
+  --marfil:#EFE9DF;--papel:#E5DED1;--tinta:#15130F; /* base */
+  --luz:#C9A46A;                       /* solo sobre fondo oscuro */
+  --barro:#7A3D14;                     /* destacar sobre fondo claro */
+  --serif:'Instrument Serif',Georgia,serif;
+  --sans:'Instrument Sans',system-ui,sans-serif;
+  --mano:'Rock Salt',cursive;
+}
